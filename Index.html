@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domiclean - Service de Nettoyage Professionnel à Marrakech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .floating-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="navbar bg-white shadow-lg sticky top-0 z-50">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16"></path>
+                    </svg>
+                </div>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#apropos">À Propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl font-bold text-primary">
+                <i class="fas fa-sparkles mr-2"></i>Domiclean
+            </a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="#accueil" class="hover:text-primary">Accueil</a></li>
+                <li><a href="#services" class="hover:text-primary">Services</a></li>
+                <li><a href="#apropos" class="hover:text-primary">À Propos</a></li>
+                <li><a href="#contact" class="hover:text-primary">Contact</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <a href="#contact" class="btn btn-primary">
+                <i class="fas fa-calendar-check mr-2"></i>Réserver Maintenant
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero min-h-screen hero-gradient">
+        <div class="hero-content text-center text-white">
+            <div class="max-w-4xl">
+                <h1 class="text-5xl font-bold mb-6">Domiclean – L'Excellence du Nettoyage à Marrakech</h1>
+                <p class="text-xl mb-8">Rapidité, Qualité et Confiance au cœur de Guéliz. Nous redonnons de l'éclat à votre intérieur en un temps record.</p>
+                <div class="flex flex-wrap justify-center gap-4 mb-8">
+                    <div class="card bg-white/10 backdrop-blur-sm text-white p-6 w-72">
+                        <i class="fas fa-bolt text-4xl mb-4 text-yellow-300"></i>
+                        <h3 class="text-xl font-bold mb-2">Ultra Rapide</h3>
+                        <p>Intervention ponctuelle et efficace</p>
+                    </div>
+                    <div class="card bg-white/10 backdrop-blur-sm text-white p-6 w-72">
+                        <i class="fas fa-award text-4xl mb-4 text-yellow-300"></i>
+                        <h3 class="text-xl font-bold mb-2">Qualité Supérieure</h3>
+                        <p>Équipement moderne et produits certifiés</p>
+                    </div>
+                    <div class="card bg-white/10 backdrop-blur-sm text-white p-6 w-72">
+                        <i class="fas fa-map-marker-alt text-4xl mb-4 text-yellow-300"></i>
+                        <h3 class="text-xl font-bold mb-2">Proximité</h3>
+                        <p>Basés à Guéliz, près de l'Université</p>
+                    </div>
+                </div>
+                <a href="#services" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-arrow-down mr-2"></i>Découvrir nos Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Nos Services</h2>
+                <p class="text-xl text-gray-600">Des solutions de nettoyage adaptées à tous vos besoins</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="card bg-base-100 shadow-xl service-card">
+                    <figure class="px-6 pt-6">
+                        <img src="https://skyagent-artifacts.skywork.ai/image/2009229570427334656/352a5c04-9960-47c8-b5f2-faeb6b8c3318/prod_agent_2009229570427334656/cleaning_team_service_20260108114415_1.png" alt="Nettoyage Résidentiel" class="rounded-xl h-48 w-full object-cover">
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">Nettoyage Résidentiel</h3>
+                        <p>Appartements, Villas et Studios. Service complet pour votre domicile.</p>
+                        <div class="card-actions justify-between items-center mt-4">
+                            <span class="text-2xl font-bold text-primary">À partir de 150 DH</span>
+                            <button class="btn btn-primary btn-sm">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="card bg-base-100 shadow-xl service-card">
+                    <figure class="px-6 pt-6">
+                        <img src="https://skyagent-artifacts.skywork.ai/image/2009229570427334656/fadfda58-9402-43e8-982d-c34a290bdbac/prod_agent_2009229570427334656/before_after_cleaning_20260108114415_1.png" alt="Nettoyage Approfondi" class="rounded-xl h-48 w-full object-cover">
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">Nettoyage Approfondi</h3>
+                        <p>Deep Cleaning idéal pour cuisines, salles de bain et après travaux.</p>
+                        <div class="card-actions justify-between items-center mt-4">
+                            <span class="text-2xl font-bold text-primary">À partir de 250 DH</span>
+                            <button class="btn btn-primary btn-sm">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="card bg-base-100 shadow-xl service-card">
+                    <figure class="px-6 pt-6">
+                        <img src="https://skyagent-artifacts.skywork.ai/image/2009229570427334656/ad2f823b-326f-44c6-a103-0b1676beaa6a/prod_agent_2009229570427334656/sofa_carpet_cleaning_20260108114414_1.png" alt="Nettoyage Canapés & Tapis" class="rounded-xl h-48 w-full object-cover">
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">Canapés & Tapis</h3>
+                        <p>Shampouinage et désinfection à domicile avec équipement professionnel.</p>
+                        <div class="card-actions justify-between items-center mt-4">
+                            <span class="text-2xl font-bold text-primary">À partir de 200 DH</span>
+                            <button class="btn btn-primary btn-sm">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="card bg-base-100 shadow-xl service-card">
+                    <figure class="px-6 pt-6">
+                        <img src="https://skyagent-artifacts.skywork.ai/image/2009229570427334656/36a978ab-8a34-4fa6-b8b8-fa74f2adf8fb/prod_agent_2009229570427334656/airbnb_cleaning_20260108114413_1.png" alt="Service Airbnb" class="rounded-xl h-48 w-full object-cover">
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">Service Airbnb</h3>
+                        <p>Gestion du ménage entre locations. Spécial investisseurs à Marrakech.</p>
+                        <div class="card-actions justify-between items-center mt-4">
+                            <span class="text-2xl font-bold text-primary">À partir de 180 DH</span>
+                            <button class="btn btn-primary btn-sm">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="card bg-base-100 shadow-xl service-card">
+                    <figure class="px-6 pt-6">
+                        <div class="bg-gradient-to-br from-blue-400 to-purple-500 rounded-xl h-48 w-full flex items-center justify-center">
+                            <i class="fas fa-building text-6xl text-white"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">Bureaux & Commerces</h3>
+                        <p>Entretien de locaux professionnels avec planning personnalisé.</p>
+                        <div class="card-actions justify-between items-center mt-4">
+                            <span class="text-2xl font-bold text-primary">Sur devis</span>
+                            <button class="btn btn-primary btn-sm">Devis</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="card bg-base-100 shadow-xl service-card">
+                    <figure class="px-6 pt-6">
+                        <div class="bg-gradient-to-br from-green-400 to-blue-500 rounded-xl h-48 w-full flex items-center justify-center">
+                            <i class="fas fa-tools text-6xl text-white"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">Nettoyage après Chantier</h3>
+                        <p>Remise en état après travaux de construction ou rénovation.</p>
+                        <div class="card-actions justify-between items-center mt-4">
+                            <span class="text-2xl font-bold text-primary">À partir de 300 DH</span>
+                            <button class="btn btn-primary btn-sm">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À Propos Section -->
+    <section id="apropos" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">À Propos de Domiclean</h2>
+                    <p class="text-lg text-gray-700 mb-6">
+                        Située au centre de Marrakech (Guéliz), Domiclean est née d'une volonté de simplifier la vie des Marrakchis. 
+                        Nous combinons un savoir-faire artisanal avec une rapidité d'exécution adaptée au rythme de vie moderne.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="stat bg-white rounded-lg p-4">
+                            <div class="stat-value text-primary">500+</div>
+                            <div class="stat-title">Clients Satisfaits</div>
+                        </div>
+                        <div class="stat bg-white rounded-lg p-4">
+                            <div class="stat-value text-primary">3</div>
+                            <div class="stat-title">Ans d'Expérience</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="badge badge-primary badge-lg">Nettoyage professionnel Marrakech</div>
+                        <div class="badge badge-secondary badge-lg">Femme de ménage Guéliz</div>
+                        <div class="badge badge-accent badge-lg">Nettoyage après chantier</div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://skyagent-artifacts.skywork.ai/image/2009229570427334656/352a5c04-9960-47c8-b5f2-faeb6b8c3318/prod_agent_2009229570427334656/cleaning_team_service_20260108114415_1.png" alt="Équipe Domiclean" class="rounded-lg shadow-lg">
+                    <img src="https://skyagent-artifacts.skywork.ai/image/2009229570427334656/fadfda58-9402-43e8-982d-c34a290bdbac/prod_agent_2009229570427334656/before_after_cleaning_20260108114415_1.png" alt="Résultats de nettoyage" class="rounded-lg shadow-lg mt-8">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Contact & Réservation</h2>
+                <p class="text-xl text-gray-600">Contactez-nous pour un devis gratuit</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Formulaire -->
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body">
+                        <h3 class="card-title text-2xl mb-6">Demande de Devis</h3>
+                        <form class="space-y-4">
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text">Nom complet</span>
+                                </label>
+                                <input type="text" placeholder="Votre nom" class="input input-bordered" required>
+                            </div>
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text">Téléphone</span>
+                                </label>
+                                <input type="tel" placeholder="06XXXXXXXX" class="input input-bordered" required>
+                            </div>
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text">Type de service</span>
+                                </label>
+                                <select class="select select-bordered" required>
+                                    <option disabled selected>Choisir un service</option>
+                                    <option>Nettoyage Résidentiel</option>
+                                    <option>Nettoyage Approfondi</option>
+                                    <option>Canapés & Tapis</option>
+                                    <option>Service Airbnb</option>
+                                    <option>Bureaux & Commerces</option>
+                                    <option>Nettoyage après Chantier</option>
+                                </select>
+                            </div>
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text">Date souhaitée</span>
+                                </label>
+                                <input type="date" class="input input-bordered" required>
+                            </div>
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text">Message (optionnel)</span>
+                                </label>
+                                <textarea class="textarea textarea-bordered" placeholder="Détails supplémentaires..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full">
+                                <i class="fas fa-paper-plane mr-2"></i>Envoyer la demande
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Informations de contact -->
+                <div>
+                    <div class="card bg-primary text-primary-content shadow-xl mb-6">
+                        <div class="card-body">
+                            <h3 class="card-title text-2xl mb-4">Nos Coordonnées</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-center">
+                                    <i class="fas fa-phone text-2xl mr-4"></i>
+                                    <div>
+                                        <p class="font-bold">Téléphone</p>
+                                        <p>0710068762</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-envelope text-2xl mr-4"></i>
+                                    <div>
+                                        <p class="font-bold">E-mail</p>
+                                        <p>Domiclean.service@gmail.com</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-map-marker-alt text-2xl mr-4"></i>
+                                    <div>
+                                        <p class="font-bold">Adresse</p>
+                                        <p>Guéliz, près de l'Université, Marrakech</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Zone d'intervention -->
+                    <div class="card bg-base-100 shadow-xl">
+                        <div class="card-body">
+                            <h3 class="card-title text-xl mb-4">Zone d'Intervention</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <div class="badge badge-outline">Guéliz</div>
+                                <div class="badge badge-outline">Hivernage</div>
+                                <div class="badge badge-outline">Palmeraie</div>
+                                <div class="badge badge-outline">Agdal</div>
+                                <div class="badge badge-outline">Majorelle</div>
+                                <div class="badge badge-outline">Tout Marrakech</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="mt-12">
+                <h3 class="text-2xl font-bold text-center mb-6">Notre Localisation</h3>
+                <div class="rounded-lg overflow-hidden shadow-xl">
+                    <iframe 
+     
